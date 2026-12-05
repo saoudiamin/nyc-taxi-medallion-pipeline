@@ -1,0 +1,12 @@
+# Fichiers CSV kbar (GitHub y-refusi > 100MB)
+*.csv
+*.parquet
+*.zip
+
+# Logs Airflow w fichiers Docker temporaires
+logs/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
